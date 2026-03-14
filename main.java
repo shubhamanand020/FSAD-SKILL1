@@ -3,6 +3,7 @@ public class main {
         System.out.println("Hello, Git Commands!");
         for (int i = 1; i <= 5; i++) {
             System.out.println("This is line number: " + i);
+            System.out.println("Fixed a bug in the code");
         }
     }
 
